@@ -4,15 +4,15 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Chinmayi M Haritasa — Backend &amp; AI/ML Engineer</title>
-<meta name="description" content="Backend and AI/ML engineer building production systems, from FastAPI services to low-resource Kannada NLP tools.">
+<meta name="description" content="Backend and AI/ML engineer building deployed systems, from FastAPI services to low-resource Kannada NLP tools.">
 <meta property="og:title" content="Chinmayi M Haritasa — Backend &amp; AI/ML Engineer">
-<meta property="og:description" content="Backend and AI/ML engineer building production systems, from FastAPI services to low-resource Kannada NLP tools.">
+<meta property="og:description" content="Backend and AI/ML engineer building deployed systems, from FastAPI services to low-resource Kannada NLP tools.">
 <meta property="og:image" content="https://chinmayi315.github.io/portfolio/og-image.png">
 <meta property="og:url" content="https://chinmayi315.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chinmayi M Haritasa — Backend &amp; AI/ML Engineer">
-<meta name="twitter:description" content="Backend and AI/ML engineer building production systems, from FastAPI services to low-resource Kannada NLP tools.">
+<meta name="twitter:description" content="Backend and AI/ML engineer building deployed systems, from FastAPI services to low-resource Kannada NLP tools.">
 <meta name="twitter:image" content="https://chinmayi315.github.io/portfolio/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -118,7 +118,7 @@
   .edu-card .dates { color: var(--ink-faint); font-family: var(--mono); font-size: 0.78rem; }
 
   /* ---------- Projects (cards + modal) ---------- */
-  .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .proj-card {
     background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 28px;
     cursor: pointer; position: relative; overflow: hidden; transition: transform 0.3s, border-color 0.3s;
@@ -191,12 +191,15 @@
   /* ---------- Leadership ---------- */
   .lead-card {
     background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 34px;
-    position: relative; overflow: hidden;
+    position: relative; overflow: hidden; margin-bottom: 16px;
   }
   .lead-card::before { content: ''; position: absolute; top: -60%; right: -10%; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, var(--indigo), transparent 70%); opacity: 0.15; }
   .lead-card .tag { font-family: var(--mono); font-size: 0.74rem; color: var(--indigo); letter-spacing: 0.06em; margin-bottom: 14px; display: block; }
   .lead-card h3 { font-family: var(--serif); font-size: 1.6rem; font-weight: 400; margin-bottom: 14px; }
   .lead-card p { color: var(--ink-dim); line-height: 1.75; max-width: 65ch; }
+  .lead-card .lead-links { margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; position: relative; }
+  .lead-card .lead-links a { font-family: var(--mono); font-size: 0.78rem; color: var(--ink); border: 1px solid var(--border); padding: 8px 16px; border-radius: 8px; transition: all 0.25s; }
+  .lead-card .lead-links a:hover { border-color: var(--indigo); color: var(--indigo); }
 
   /* ---------- Skills ---------- */
   .skills-list { border-top: 1px solid var(--border); }
@@ -209,12 +212,14 @@
   .cert-card {
     background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 24px 28px;
     display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 10px;
-    transition: border-color 0.3s, transform 0.3s;
+    transition: border-color 0.3s, transform 0.3s; color: inherit;
   }
   .cert-card:hover { border-color: var(--indigo); transform: translateY(-2px); }
   .cert-card h4 { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
   .cert-card span.issuer { color: var(--ink-dim); font-size: 0.86rem; }
   .cert-card .year { font-family: var(--mono); color: var(--ink-faint); font-size: 0.82rem; }
+  .cert-card .cert-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+  .cert-card .view-cert { font-family: var(--mono); font-size: 0.76rem; color: var(--indigo); }
 
   /* ---------- Contact ---------- */
   #contact { text-align: center; padding-bottom: 100px; }
@@ -258,7 +263,7 @@
     <div class="hero-inner">
       <span class="pill"><span class="dot"></span> OPEN TO BACKEND &amp; AI/ML ROLES</span>
       <h1>Building backend systems, powered by <span class="accent">AI/ML</span>.</h1>
-      <p class="lede">Final-year Computer Science (Data Science) student, backend and AI/ML engineer. I design and ship APIs and ML-driven systems — from a production FastAPI service to a voice-based stress detection app.</p>
+      <p class="lede">Final-year Computer Science (Data Science) student, backend and AI/ML engineer. I design and ship APIs and ML-driven systems — from deployed FastAPI services to a voice-based stress detection app.</p>
       <a href="#projects" class="btn-primary">View Projects ↓</a>
       <div class="scroll-hint">SCROLL <span class="arrow">↓</span></div>
     </div>
@@ -313,6 +318,12 @@
         <p>Live Kannada prosody engine — classifies poetic syllable weight in real time.</p>
         <span class="open-cta">VIEW DETAILS <span class="arrow">→</span></span>
       </button>
+      <button class="proj-card" data-modal="astrolithos">
+        <span class="status-tag status-operational"><span class="dot"></span> LIVE DEMO</span>
+        <h3>AstroLithos</h3>
+        <p>SIH 2026 prototype — manganese reserve mapping and production shortfall prediction (simulated data).</p>
+        <span class="open-cta">VIEW DETAILS <span class="arrow">→</span></span>
+      </button>
       <button class="proj-card" data-modal="sentiment">
         <span class="status-tag status-limited"><span class="dot"></span> NOTEBOOK</span>
         <h3>Kannada Sentiment Analysis</h3>
@@ -330,8 +341,12 @@
         <div class="changelog-date">MAY 2026 — AUG 2026</div>
         <div>
           <h3>AI Engineer Intern</h3><span class="co">Laneway</span>
-          <p>Contributed to backend development for an AI-powered platform, working across API design, database logic, and system integration.</p>
-          <div class="tag-row"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span></div>
+          <ul>
+            <li>Built and maintained FastAPI and PostgreSQL backend features for VAYO, a community matching and events platform, working with a PM and a frontend team</li>
+            <li>Rewrote the karma system (monthly caps, tier updates) and wrote database migrations</li>
+            <li>Took over the Tally, Google Sheets and Brevo hiring-email automation: migrated it to Railway and fixed a date-format bug that stalled candidate records</li>
+          </ul>
+          <div class="tag-row"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Railway</span></div>
         </div>
       </div>
       <div class="changelog-item">
@@ -353,6 +368,15 @@
     <span class="eyebrow reveal">Leadership &amp; Achievements</span>
     <h2 class="section-title reveal">Where I've led.</h2>
     <div class="lead-card reveal">
+      <span class="tag">TEAM LEAD — TEAM ASTROLITHOS</span>
+      <h3>Smart India Hackathon 2026 (SIH26009)</h3>
+      <p>Led the team and built the working prototype for the problem statement on using AI/ML and space technology to identify manganese reserves and overcome production shortfalls — reserve mapping, 14-day shortfall prediction and recommended actions in a Streamlit app. Uses simulated data.</p>
+      <div class="lead-links">
+        <a href="https://astrolithos.streamlit.app/">Live demo →</a>
+        <a href="https://github.com/Chinmayi315/AstroLithos">View repo →</a>
+      </div>
+    </div>
+    <div class="lead-card reveal">
       <span class="tag">TEAM LEAD — TEAM GAGANA</span>
       <h3>ISRO Bharatiya Antariksh Hackathon 2026</h3>
       <p>Led the team's Phase 1 submission — proposal and presentation for generative AI-based cloud removal and reconstruction on LISS-IV satellite imagery.</p>
@@ -364,10 +388,10 @@
     <h2 class="section-title reveal">What I build with.</h2>
     <div class="skills-list reveal">
       <div class="skills-row"><span class="label">PROGRAMMING LANGUAGES</span><span class="value">Python, C, SQL, Java</span></div>
-      <div class="skills-row"><span class="label">CORE CONCEPTS</span><span class="value">Machine Learning, Data Structures &amp; Algorithms, DBMS</span></div>
-      <div class="skills-row"><span class="label">BACKEND &amp; DATABASES</span><span class="value">FastAPI, PostgreSQL, SQL</span></div>
-      <div class="skills-row"><span class="label">LIBRARIES &amp; TOOLS</span><span class="value">Pandas, NumPy, Scikit-learn, NLTK, TextBlob, Matplotlib</span></div>
-      <div class="skills-row"><span class="label">DEV TOOLS</span><span class="value">Git, GitHub, Jupyter Notebook</span></div>
+      <div class="skills-row"><span class="label">CORE CONCEPTS</span><span class="value">OOP, Machine Learning, Data Structures &amp; Algorithms, DBMS</span></div>
+      <div class="skills-row"><span class="label">BACKEND &amp; DATABASES</span><span class="value">FastAPI, REST APIs, PostgreSQL, SQL, SQLAlchemy, JWT Auth</span></div>
+      <div class="skills-row"><span class="label">LIBRARIES &amp; TOOLS</span><span class="value">Pandas, NumPy, Scikit-learn, NLTK, TextBlob, Matplotlib, librosa, Streamlit, Plotly</span></div>
+      <div class="skills-row"><span class="label">DEV TOOLS</span><span class="value">Git, GitHub, Jupyter Notebook, Render, Railway, Expo/EAS</span></div>
     </div>
   </section>
 
@@ -375,8 +399,14 @@
     <span class="eyebrow reveal">Certifications</span>
     <h2 class="section-title reveal">Verified learning.</h2>
     <div class="reveal">
-      <div class="cert-card"><div><h4>Natural Language Processing</h4><span class="issuer">NPTEL, IIT Kharagpur — Elite Certificate</span></div><span class="year">2026</span></div>
-      <div class="cert-card"><div><h4>Cloud Computing</h4><span class="issuer">NPTEL</span></div><span class="year">2025</span></div>
+      <a class="cert-card" href="certificates/nlp-nptel.pdf" target="_blank" rel="noopener">
+        <div><h4>Natural Language Processing</h4><span class="issuer">NPTEL, IIT Kharagpur — Elite Certificate</span></div>
+        <div class="cert-right"><span class="year">2026</span><span class="view-cert">View certificate ↗</span></div>
+      </a>
+      <a class="cert-card" href="certificates/cloud-computing-nptel.pdf" target="_blank" rel="noopener">
+        <div><h4>Cloud Computing</h4><span class="issuer">NPTEL</span></div>
+        <div class="cert-right"><span class="year">2025</span><span class="view-cert">View certificate ↗</span></div>
+      </a>
     </div>
   </section>
 
@@ -518,6 +548,17 @@ const PROJECTS = {
     ],
     tags: ['FastAPI', 'Unicode processing', 'NLP'],
   },
+  astrolithos: {
+    status: 'status-operational', statusText: 'LIVE DEMO',
+    title: 'AstroLithos — Manganese Reserve Mapping & Shortfall Prediction',
+    desc: 'My Smart India Hackathon 2026 prototype (SIH26009), built as a Streamlit app with three parts: reserve mapping that flags probable manganese zones from a spectral band-ratio index, shortfall prediction that forecasts the next 14 days of production with a Random Forest and flags at-risk days, and recommendations that map each at-risk day to a corrective action. It runs on simulated data, since real MOIL operations data and satellite scenes are not available — the pipeline is built so real data can be swapped in.',
+    steps: ['Spectral band values (simulated)', 'Ferrous band-ratio index', 'Probable manganese zones flagged', 'Random Forest forecasts 14-day production', 'At-risk days mapped to actions'],
+    links: [
+      { text: 'Try it live →', href: 'https://astrolithos.streamlit.app/' },
+      { text: 'View repo →', href: 'https://github.com/Chinmayi315/AstroLithos' },
+    ],
+    tags: ['Streamlit', 'scikit-learn', 'Plotly', 'Pandas', 'NumPy'],
+  },
   sentiment: {
     status: 'status-limited', statusText: 'NOTEBOOK',
     title: 'Kannada Sentiment Analysis',
@@ -546,7 +587,7 @@ function openModal(key) {
         `).join('')}
       </div>
     </div>
-    ${p.chart ? `<div class="modal-chart-box"><span class="chart-label">SAMVAD — MODEL ACCURACY COMPARED (REAL RESULTS)</span><canvas id="modal-chart-canvas" height="200"></canvas></div>` : ''}
+    ${p.chart ? `<div class="modal-chart-box"><span class="chart-label">SAMVAD — MODEL ACCURACY, HELD-OUT TEST SET</span><canvas id="modal-chart-canvas" height="200"></canvas></div>` : ''}
     <div class="modal-links">${p.links.map(l => `<a href="${l.href}">${l.text}</a>`).join('')}</div>
     <div class="modal-tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
   `;
@@ -558,7 +599,7 @@ function openModal(key) {
     samvadChart = new Chart(ctx, {
       type: 'bar',
       data: { labels: ['Logistic Reg.', 'SVM', 'Random Forest (deployed)'],
-        datasets: [{ label: 'Accuracy %', data: [63.9, 64.9, 74.4], backgroundColor: ['#565c6e','#565c6e','#3ddc97'], borderRadius: 6 }] },
+        datasets: [{ label: 'Accuracy %', data: [63.9, 64.9, 72.6], backgroundColor: ['#565c6e','#565c6e','#3ddc97'], borderRadius: 6 }] },
       options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } },
         scales: { y: { beginAtZero: true, max: 100, grid: { color: '#262b39' }, ticks: { color: '#9096a8' } }, x: { grid: { display: false }, ticks: { color: '#9096a8' } } } }
     });
